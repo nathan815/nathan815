@@ -25,21 +25,10 @@ At **Microsoft**, I work on the lower-level **control plane** for [Azure VMware 
 <p>
 <a href="https://nathancj.com/#activity">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://nathancj.com/readme/contributions-narrow-dark.svg">
-    <source media="(max-width: 600px)" srcset="https://nathancj.com/readme/contributions-narrow-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="https://nathancj.com/readme/contributions-wide-dark.svg">
-    <img src="https://nathancj.com/readme/contributions-wide-light.svg" alt="Contribution graph with yearly total, current streak and longest streak" width="100%">
-  </picture>
-</a>
-</p>
-
-<p>
-<a href="https://nathancj.com/#activity">
-  <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://nathancj.com/readme/repos-narrow-dark.svg">
-    <source media="(max-width: 600px)" srcset="https://nathancj.com/readme/repos-narrow-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="https://nathancj.com/readme/repos-wide-dark.svg">
-    <img src="https://nathancj.com/readme/repos-wide-light.svg" alt="My recently active public repositories" width="100%">
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://nathancj.com/readme/stats-narrow-dark.svg">
+    <source media="(max-width: 600px)" srcset="https://nathancj.com/readme/stats-narrow-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://nathancj.com/readme/stats-wide-dark.svg">
+    <img src="https://nathancj.com/readme/stats-wide-light.svg" alt="Contributions in the last year, current streak, longest streak and active days" width="100%">
   </picture>
 </a>
 </p>
