@@ -28,7 +28,7 @@ At **Microsoft**, I work on the lower-level **control plane** for [Azure VMware 
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://nathancj.com/readme/stats-narrow-dark.svg">
     <source media="(max-width: 600px)" srcset="https://nathancj.com/readme/stats-narrow-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="https://nathancj.com/readme/stats-wide-dark.svg">
-    <img src="https://nathancj.com/readme/stats-wide-light.svg" alt="Contributions in the last year, current streak, longest streak and active days" width="100%">
+    <img src="https://nathancj.com/readme/stats-wide-light.svg" alt="Contributions in the last year and all time, current and longest streak, and contributions by weekday" width="100%">
   </picture>
 </a>
 </p>
