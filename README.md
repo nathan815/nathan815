@@ -3,8 +3,7 @@
 <p>
 <a href="https://nathancj.com">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://nathancj.com/readme/header-narrow-dark.svg">
-    <source media="(max-width: 600px)" srcset="https://nathancj.com/readme/header-narrow-light.svg">
+    <source media="(max-width: 600px)" srcset="https://nathancj.com/readme/header-narrow-auto.svg?v=2">
     <source media="(prefers-color-scheme: dark)" srcset="https://nathancj.com/readme/header-wide-dark.svg">
     <img src="https://nathancj.com/readme/header-wide-light.svg" alt="Hi, I'm Nathan. Senior Software Engineer at Microsoft." width="100%">
   </picture>
@@ -25,8 +24,7 @@ At **Microsoft**, I work on the lower-level **control plane** for [Azure VMware 
 <p>
 <a href="https://nathancj.com/#activity">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://nathancj.com/readme/stats-narrow-dark.svg">
-    <source media="(max-width: 600px)" srcset="https://nathancj.com/readme/stats-narrow-light.svg">
+    <source media="(max-width: 600px)" srcset="https://nathancj.com/readme/stats-narrow-auto.svg">
     <source media="(prefers-color-scheme: dark)" srcset="https://nathancj.com/readme/stats-wide-dark.svg">
     <img src="https://nathancj.com/readme/stats-wide-light.svg" alt="Contributions in the last year and all time, current and longest streak, and contributions by weekday" width="100%">
   </picture>
