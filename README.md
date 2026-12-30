@@ -3,7 +3,7 @@
 <p>
 <a href="https://nathancj.com">
   <picture>
-    <source media="(max-width: 600px)" srcset="https://nathancj.com/readme/header-narrow-auto.svg">
+    <source media="(max-width: 600px)" srcset="https://nathancj.com/readme/header-narrow-auto.svg?v=2">
     <source media="(prefers-color-scheme: dark)" srcset="https://nathancj.com/readme/header-wide-dark.svg">
     <img src="https://nathancj.com/readme/header-wide-light.svg" alt="Hi, I'm Nathan. Senior Software Engineer at Microsoft." width="100%">
   </picture>
